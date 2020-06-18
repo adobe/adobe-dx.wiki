@@ -72,6 +72,10 @@ module.exports = {
         marketoAuthor: [`${PROJECT_PATH}/marketoAuthor/src/js/app.js`],
     },
 }
+
+#### Clientlibs in Components
+Putting a clientlib in a component is considered an anti-pattern and should never be done. All javascript should be funneled through Webpack, eslint, Babel, and Jest to ensure they follow Adobe Dx style guide and test coverage can be evaluated.
+
 ```
 Please not the camel casing as this is a Javascript file, so we are using Javascript naming conventions.
 
