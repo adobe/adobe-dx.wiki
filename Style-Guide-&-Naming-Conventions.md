@@ -1,4 +1,4 @@
-### Project Structure
+## Project Structure
 In Adobe Dx, all artifacts / modules / packages are separated into their area of concern. To date, we have:
 
 1. **Bundles** - A common set of java classes for base functionality
@@ -10,7 +10,7 @@ In Adobe Dx, all artifacts / modules / packages are separated into their area of
 
 There is an expectation that all app modules have a consistent project structure that also descend into finer areas of concern. For example, admin:
 
-#### Admin Root
+### Admin Root
 ```
 admin/app (Content Package)
 admin/app/pom.xml
@@ -44,7 +44,7 @@ We can also go deeper into areas of concern:
 /apps/dx/admin/content/config-manager
 /apps/dx/admin/services/encryptValues
 ```
-### Clientlibs
+## Clientlibs
 If we have the following clientlib structure:
 ```
 /apps/dx/admin/clientlibs/author
@@ -77,7 +77,7 @@ Please not the camel casing as this is a Javascript file, so we are using Javasc
 
 It's not required to have an author clientlib for every component, but it's important to illustrate how this should be organized if the need is there.
 
-#### Clientlibs in Components
+### Clientlibs in Components
 **Bad**
 ```
 /apps/dx/content/components/marketo/clientlib
@@ -89,10 +89,10 @@ It's not required to have an author clientlib for every component, but it's impo
 Putting a clientlib in a component is considered an anti-pattern and should never be done. All javascript should be funneled through Webpack, eslint, Babel, and Jest to ensure they follow Adobe Dx style guide and test coverage can be evaluated.
 
 
-### Resource Types
+## Resource Types
 
-### Content
+## Content
 
-### Javascript
+## Javascript
 
-### LESS
+## LESS
