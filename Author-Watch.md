@@ -11,7 +11,7 @@ Author watch is a simple tool to detect AEM authoring changes and execute a list
 ### Step 1 - Add the clientlib to customfooterlibs.html
 
 ```html
-<sly data-sly-use.clientlib="/apps/dexter/sightly/templates/clientlib.html">
+<sly data-sly-use.clientlib="/libs/granite/sightly/templates/clientlib.html">
     <sly data-sly-test="${!wcmmode.disabled}" data-sly-call="${clientlib.js @ categories='dx.admin.author'}"></sly>
 </sly>
 ```
