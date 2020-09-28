@@ -1,6 +1,6 @@
 # Responsive Configuration & Breakpoint context aware configuration
-We use in our configurations `ResponsiveConfiguration` and `Breakpoint` context aware configuration. The first one is an instance having nested a collection of [`Breakpoint`](https://github.com/adobe/adobe-dx/blob/master/bundles/core/src/main/java/com/adobe/dx/responsive/Breakpoint.java) context aware configurations
-those breakpoints are computed and stored in the request bindings `breakpoints`, that is an array of ordered breakpoints.
+We use in our configurations `ResponsiveConfiguration` and `Breakpoint` context aware configuration. The first one is an instance having nested a collection of [`Breakpoint`](https://github.com/adobe/adobe-dx/blob/master/bundles/core/src/main/java/com/adobe/dx/responsive/Breakpoint.java) context aware configurations. You can check a usage example in [docs application](https://github.com/adobe/adobe-dx/blob/master/apps/docs/content/jcr_root/conf/dx-docs/_sling_configs/com.adobe.dx.responsive.ResponsiveConfiguration/.content.xml)
+Those breakpoints are computed and stored in the request bindings `breakpoints`, that is an array of ordered breakpoints.
 
 Some configuration to pay specifically importance to:
 ## key
